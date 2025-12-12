@@ -1,0 +1,14 @@
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.AssemblyInfoInputs.cache
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.AssemblyInfo.cs
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.csproj.CoreCompileInputs.cache
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\bin\Debug\net9.0\Pizzaria.exe
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\bin\Debug\net9.0\Pizzaria.deps.json
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\bin\Debug\net9.0\Pizzaria.runtimeconfig.json
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\bin\Debug\net9.0\Pizzaria.dll
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\bin\Debug\net9.0\Pizzaria.pdb
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.dll
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\refint\Pizzaria.dll
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.pdb
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\Pizzaria.genruntimeconfig.cache
+C:\Users\Aluno 07\Desktop\Dotnet orientação a objetos\Pizzaria\obj\Debug\net9.0\ref\Pizzaria.dll
